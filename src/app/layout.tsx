@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Paz Instruments | Registro de instrumentos",
-  description: "Registro centralizado de instrumentos y equipos.",
+  title: "InstrumentsData_7B | Registro de instrumentos",
+  description: "Registro y administración de instrumentos aeronáuticos.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
